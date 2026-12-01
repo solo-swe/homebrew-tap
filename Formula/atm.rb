@@ -2,28 +2,28 @@
 class Atm < Formula
   desc "Agentic Task Manager: file-based tasks for agentic development, and their dashboard"
   homepage "https://github.com/solo-swe/agentic-task-manager"
-  version "0.44.0"
+  version "0.45.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.44.0/atm-0.44.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e61eead58ed255ce9800fa804ce1f14bdab1c84cbb74d4904856fe4d745111fb"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.45.0/atm-0.45.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a677b25c90cdd2bea0210694798a0172e1e922f812173ee79d4e5b715fb67425"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.44.0/atm-0.44.0-x86_64-apple-darwin.tar.gz"
-      sha256 "abe20ceaeb63fb1a4203b29975343d10695eb4fe3e8068e2b4c4b7148626fa94"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.45.0/atm-0.45.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2f14d5293b53ad868fa26f44613e2afbf1f63a76f120f24a6c78e5ee35be50e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.44.0/atm-0.44.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b3592d62fad44707eee330abfa5cd490c0214578cfc6c07e166edfd244f3e8f7"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.45.0/atm-0.45.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a9009d06cfaeaba7f6652a3d1621a8f9a4309d2f1eff8b746a337a33f621d605"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.44.0/atm-0.44.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f715c09c520cfd93a4864b6c9c9c849d1d2af69cb72e356143df5035c33b9096"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.45.0/atm-0.45.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b5f94351602a63c7d659780e806d19f7dbc27598cff5b5df5b11d2e9cf39f473"
     end
   end
 
