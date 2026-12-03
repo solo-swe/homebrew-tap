@@ -2,28 +2,28 @@
 class Atm < Formula
   desc "Agentic Task Manager: file-based tasks for agentic development, and their dashboard"
   homepage "https://github.com/solo-swe/agentic-task-manager"
-  version "0.46.0"
+  version "0.47.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.46.0/atm-0.46.0-aarch64-apple-darwin.tar.gz"
-      sha256 "caff5e8528e7e92f0b9a24b3f2329cad9f96a495f3fd2ebcd4043cda4d241b43"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.47.0/atm-0.47.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cef3740a46b526839d34cb2cc16d41a1d7a9089b907204f809ab68c41e937e3d"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.46.0/atm-0.46.0-x86_64-apple-darwin.tar.gz"
-      sha256 "83798c8f99c0d1fa4e401308159d1864f9fc601e791e42cf4e691e63614fa582"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.47.0/atm-0.47.0-x86_64-apple-darwin.tar.gz"
+      sha256 "fd892c3cfe31e48890f6755c63ee6edb885c6c70ca30b5f2e915fb798e122ec1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.46.0/atm-0.46.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8aebee46d38ff0d8c4f1c3c457bc63c827d1cfc2cb2bd733b23a9e2c7cb8dd82"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.47.0/atm-0.47.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e1d3a35e15d7f1a950186c458a6fec9183099ff78fe8066a43acb7c4ec6cb69e"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.46.0/atm-0.46.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b8977b3400d57ea2447676654a7bb18ec14963b5a33cae2cff7cb935dc00308e"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.47.0/atm-0.47.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4b057fd3f83d28ddbaeb940f591f5ee885b096e1e5efea770c306911ec54255d"
     end
   end
 
