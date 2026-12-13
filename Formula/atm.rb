@@ -2,28 +2,28 @@
 class Atm < Formula
   desc "Agentic Task Manager: file-based tasks for agentic development, and their dashboard"
   homepage "https://github.com/solo-swe/agentic-task-manager"
-  version "0.48.0"
+  version "0.49.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.48.0/atm-0.48.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a41f166f15c71be2e33f52cc43d9c408d1f7b29ad053ccfcc767b7e0d0d30a13"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.49.0/atm-0.49.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9338ce1c537f440883bb5737a925dc2bd39ad8bf287e83cb5a6fc732771c67ef"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.48.0/atm-0.48.0-x86_64-apple-darwin.tar.gz"
-      sha256 "30a1221992fb6a5699430311aebc01dd9c686323e047814eda3b0806190a4488"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.49.0/atm-0.49.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9090dafb5f79aab816830bb31e4e6d214b1b69adf1f6e727f387d94b246f58a5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.48.0/atm-0.48.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "025c4b46ecebe651b6d54c9a355e5dfc2e6a0e594ae053e575d545a365b21baa"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.49.0/atm-0.49.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "55a138a289c48ae864e0b5e5e45c9a336378f3e745cd50fe20010e5e48d9fe07"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.48.0/atm-0.48.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "705b6e9e5560df548883019985f677c0649129c33101da8d3e2528ab490797ec"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.49.0/atm-0.49.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f0337bd7ce34a50419036e796e715f45e4e6c27187f3fb5b89ff9f96b96dada9"
     end
   end
 
