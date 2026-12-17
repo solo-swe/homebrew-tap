@@ -1,7 +1,7 @@
 # Written by agentic-task-manager's release (packaging/homebrew-cask.sh): don't edit it by hand.
 cask "atm-app" do
-  version "0.50.0"
-  sha256 "0c58a1eb5626b758bda5723b99e84787327ac88ad2547ac64bd480b6d4a54a76"
+  version "0.51.0"
+  sha256 "9df3f951cb32867dc1689cb49605077c62e0a9acbd8f813dd123ef72a8324095"
 
   url "https://github.com/solo-swe/agentic-task-manager/releases/download/v#{version}/atm-app-#{version}-universal.dmg"
   name "Agentic Task Manager"
