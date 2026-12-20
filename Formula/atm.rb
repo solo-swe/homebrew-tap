@@ -2,28 +2,28 @@
 class Atm < Formula
   desc "Agentic Task Manager: file-based tasks for agentic development, and their dashboard"
   homepage "https://github.com/solo-swe/agentic-task-manager"
-  version "0.51.0"
+  version "0.52.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.51.0/atm-0.51.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ac2a1445cf37a9adeec754158322d63585babf26f2b47f6cf7c686db5743f05d"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ff64d6d3d486c7c48c1b5a6d77aa257b6c0c166c0fcf624bc17699c2def2080c"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.51.0/atm-0.51.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fac421861642928f97a3609a40ddb5e741e486bd687184ac4a2d6d2c3710247e"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f9d6c1d138fd41c67503df2832cb76113e6b69ec6d4c67dd41288f02bf23034b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.51.0/atm-0.51.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d1242d7df49a3267ccff71c3d8f35d26fe7cd5531cb6c4b266b17aa4d0459aa5"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "80520f9fb08082ac9d965a30057632fce53294b2fa313c7b712c7cc04dacccee"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.51.0/atm-0.51.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2f079045f73ba74058d8554a8ab308ff26e01c7ba0d15dce4aaea099146188e8"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f9ba89429313d03ccc7beeed9b2763c2098d8c0eecbb98d710b573e770175d53"
     end
   end
 
