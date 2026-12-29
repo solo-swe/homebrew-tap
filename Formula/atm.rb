@@ -2,28 +2,28 @@
 class Atm < Formula
   desc "Agentic Task Manager: file-based tasks for agentic development, and their dashboard"
   homepage "https://github.com/solo-swe/agentic-task-manager"
-  version "0.52.0"
+  version "0.53.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ff64d6d3d486c7c48c1b5a6d77aa257b6c0c166c0fcf624bc17699c2def2080c"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.53.0/atm-0.53.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0d63c1a22686af13fd7eec3580b69def69c881e9234bb04d338c35d3cc3ec18b"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f9d6c1d138fd41c67503df2832cb76113e6b69ec6d4c67dd41288f02bf23034b"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.53.0/atm-0.53.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f9b5a7e1ca4b96109b2ee1679925b21640b253859a4f363170e14434c4ead74a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "80520f9fb08082ac9d965a30057632fce53294b2fa313c7b712c7cc04dacccee"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.53.0/atm-0.53.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d5b3854014da5bcd5ef1bdbf44f16015620c50c4ff1497fa70a05e9590528bc2"
     end
     on_intel do
-      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.52.0/atm-0.52.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f9ba89429313d03ccc7beeed9b2763c2098d8c0eecbb98d710b573e770175d53"
+      url "https://github.com/solo-swe/agentic-task-manager/releases/download/v0.53.0/atm-0.53.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9ba3afbc0f2e7aece26be6d161139a91eb22643ff8adb978792846b9245ce64e"
     end
   end
 
